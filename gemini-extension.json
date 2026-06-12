@@ -1,0 +1,5 @@
+{
+  "name": "backend-scalable",
+  "version": "1.0.0",
+  "description": "Cria e configura projetos backend escaláveis e manuteníveis (ex: NestJS, Express, FastAPI) com as melhores práticas de Clean/Hexagonal Architecture e injeta a sandbox local de agentes de IA como uma extensão local."
+}
